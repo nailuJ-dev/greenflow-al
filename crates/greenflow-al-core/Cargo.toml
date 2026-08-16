@@ -1,0 +1,19 @@
+[package]
+name = "greenflow-al-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "GreenFlow-AL core domain library"
+
+[dependencies]
+serde.workspace = true
+thiserror.workspace = true
+
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
