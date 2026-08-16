@@ -2,6 +2,7 @@
 resolver = "2"
 members = [
   "crates/greenflow-al-core",
+  "crates/greenflow-al-service",
   "crates/greenflow-al-cli",
 ]
 
