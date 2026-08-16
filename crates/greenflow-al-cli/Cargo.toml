@@ -1,0 +1,21 @@
+[package]
+name = "greenflow-al-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[[bin]]
+name = "greenflow"
+path = "src/main.rs"
+
+[dependencies]
+greenflow-al-core = { path = "../greenflow-al-core" }
+anyhow.workspace = true
+clap.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true
